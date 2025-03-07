@@ -2,42 +2,111 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <meta name="description" content="Web site created using create-react-app"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <link rel="icon" href="icon.png" sizes="80x60" type="image/png">
+    <title>Mkhuseli Mditshwa Portfolio</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+    
+    <header>
+      <div class="container">
+        <h1><i class="fas fa-laptop-code"></i> Mkhuseli Mditshwa</h1>
+        <p>Full Stack Developer | Web Developer | Problem Solver</p>
+      </div>
+    </header>
+    
+  
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-container">
+        <img src="icon.png" alt="Logo" class="nav-logo">
+        <ul>
+          <li><a href="#bio">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    
+  
+    <!-- Bio Section -->
+    <section id="bio" class="container">
+      <div class="bio-text">
+          <h2>About Me</h2>
+          <p>Hello! I'm Mkhuseli Mditshwa, a passionate web developer with over 2 years of experience in building responsive and user-friendly websites. I specialize in front-end development and have a keen eye for design. When I'm not coding, I enjoy hiking, photography, and exploring new technologies.</p>
+      </div>
+      <div class="bio-image">
+          <img src="mkh.jpeg" alt="Mkhuseli Mditshwa">
+      </div>
+  </section>
+  
+    <!-- Skills Section -->
+    <section id="skills" class="container">
+      <h2>Skills</h2>
+      <ul>
+        <li><i class="fab fa-html5"></i> HTML, CSS, JavaScript</li>
+        <li><i class="fab fa-react"></i> React, Node.js</li>
+        <li><i class="fas fa-pencil-ruler"></i> UI/UX Design (Figma, Adobe XD)</li>
+        <li><i class="fab fa-github"></i> Version Control (Git, GitHub)</li>
+        <li><i class="fas fa-laptop-code"></i> Responsive Web Design</li>
+      </ul>
+    </section>
+    
+  
+    <!-- Experience Section -->
+    <section id="experience" class="container">
+      <h2>Experience</h2>
+      <div class="experience-item">
+        <h3>Web Developer at Capaciti</h3>
+        <p><em>December 2024 - Present</em></p>
+        <p>Developed and maintained responsive websites and web applications for clients, ensuring optimal performance and user experience. Collaborated with designers and backend developers to deliver high-quality projects.</p>
+      </div>
+      <div class="experience-item">
+        <h3> Web Designer</h3>
+        <p><em>Jun 2023 - Dec 2024</em></p>
+        <p>Worked with small businesses to create custom websites, focusing on clean design and functionality. Managed client relationships and delivered projects on time.</p>
+      </div>
+    </section>
+  
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+      <h2>Contact Me</h2>
+      <p>If you'd like to get in touch, feel free to reach out via email or connect with me on social media.</p>
+      <ul>
+        <li><i class="fas fa-envelope"></i> Email: <a href="mailto:mkhuselimditshwa23@gmail.com">mkhuselimditshwa23@gmail.com</a></li>
+        <li><i class="fab fa-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/in/mkhuseli-mditshwa-784b60347" target="_blank">linkedin.com/in/MkhuseliMditshwa</a></li>
+        <li><i class="fab fa-github"></i> GitHub: <a href="https://github.com/Mkhuseli23" target="_blank">github.com/mkhuseli23</a></li>
+      </ul>
+      <!-- Contact Form -->
+      <form action="http://localhost:3001/send-email" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required placeholder="Your Name">
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Your Email">
+        
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required placeholder="Your Message"></textarea>
+        
+        <button type="submit">Send Message</button>
+      </form>
+       
+    </section>
+    
+    
+  
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2023 Mkhuseli Mditshwa. All rights reserved.</p>
+      </div>
+    </footer>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
   </body>
 </html>
